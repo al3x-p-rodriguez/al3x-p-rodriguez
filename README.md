@@ -11,4 +11,4 @@ Ways to contact me: alex1359932@gmail.com or aprodriguez@usf.edu
 - 🚩 Participating in CTF challenges and Hack The Box labs.
 - 🤖 Building machine learning pipelines for text classification and security datasets using Python and scikit-learn.
 
-**Today's Date:** Friday, November 6
+**Today's Date:** Thursday, December 3
