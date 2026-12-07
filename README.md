@@ -12,4 +12,4 @@ Ways to contact me: alex1359932@gmail.com or aprodriguez@usf.edu
 - 🤖 Building machine learning pipelines for text classification and security datasets using Python and scikit-learn.
 - 👨‍💻 Preparing for my CompTIA Security+
 
-**Today's Date:** Sunday, December 6
+**Today's Date:** Monday, December 7
